@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [14.8.8](https://github.com/mojaloop/event-sdk/compare/v14.8.7...v14.8.8) (2026-12-04)
+
 ### [14.8.7](https://github.com/mojaloop/event-sdk/compare/v14.8.6...v14.8.7) (2026-11-23)
 
 ### [14.8.6](https://github.com/mojaloop/event-sdk/compare/v14.8.5...v14.8.6) (2026-09-22)
