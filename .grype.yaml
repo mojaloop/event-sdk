@@ -1,12 +1,6 @@
 scan-type: source
 disabled: false
 ignore:
-  - vulnerability: GHSA-mh99-v99m-4gvg
-    include-aliases: true
-    reason: 'Unfixable npm transitive vulnerability: brace-expansion (high severity) as of 2026-09-17'
-  - vulnerability: GHSA-rgw5-rvv9-x895
-    include-aliases: true
-    reason: 'Unfixable npm transitive vulnerability: brace-expansion (high severity) as of 2026-09-17'
 output:
   - table
   - json
